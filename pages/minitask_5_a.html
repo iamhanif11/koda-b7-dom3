@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Films List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              roboto: ["Roboto", "sans-serif"],
+              outfit: ["Outfit", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="../js/minitask_5_a.js" defer></script>
+    </head>
+  <body class="bg-gray-950 text-white min-h-screen w-full overflow-x-hidden">
+    <header
+      class="border-b border-green-400 w-full px-4 sm:px-16 lg:px-40 py-4 flex justify-between"
+    >
+      <a href="index.html" class="logo flex items-center gap-2 cursor-pointer">
+        <p class="font-outfit text-sm font-semibold text-green-400">
+          MOVIESPACE
+        </p>
+      </a>
+      <div class="menu flex items-center gap-3">
+        <a href="index.html"
+          class="bg-gray-950 px-4 py-1 rounded-full font-roboto text-sm font-medium cursor-pointer hover:bg-gray-600"
+        >
+          ALL FILM
+        </a>
+        <button
+          class="bg-gray-950 px-4 py-1 rounded-full font-roboto text-sm font-medium cursor-pointer hover:bg-gray-600"
+        >
+          MY WATCHLIST
+        </button>
+      </div>
+    </header>
+
+    <section class="px-40 py-16">
+        <div id="movie-detail" class="flex gap-8 items-center" >
+             <img
+            id="poster"
+            src="" alt="poster"
+            class="w-48 sm:w-56 rounded-lg object-cover flex-shrink-0"
+        />
+
+        <div class="flex flex-col gap-3">
+
+            <div id="genres" class="flex flex-wrap gap-2"></div>
+
+            <h1 id="title" class="text-white text-3xl font-bold"></h1>
+
+            <div class="flex items-center gap-2">
+                <span id="rating" class="text-white font-semibold"></span>
+                <span class="text-yellow-400">⭐</span>
+               <img src="../assets/IMDB_Logo_2016 1.svg" alt="imdb-logo" class="w-[40px]">
+            </div>
+
+
+            <p id="overview" class="text-gray-400 text-sm leading-relaxed max-w-lg"></p>
+
+            <p id="director" class="text-white text-sm"></p>
+
+            <p id="cast" class="text-white text-sm"></p>
+
+
+            <button class="
+                border border-white text-white
+                text-sm font-medium
+                px-6 py-2 rounded-full
+                w-fit mt-2
+                hover:bg-white hover:text-black
+                transition-colors cursor-pointer
+            ">
+                ADD TO WATCHLIST
+            </button>
+        </div>
+
+    </section>
+
+  </body>
+</html>
